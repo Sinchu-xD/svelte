@@ -1,5 +1,13 @@
 # svelte
 
+## 5.64.1
+
+### Patch Changes
+
+- fix: reset `bind:duration`, `bind:videoWidth` and `bind:videoHeight` when the media source is cleared ([#20188](https://github.com/sveltejs/svelte/pull/20188))
+
+- perf: tree-shake merge request handling out of apps that don't use `getAbortSignal` ([#19457](https://github.com/sveltejs/svelte/pull/19457))
+
 ## 5.64.0
 
 ### Minor Changes
